@@ -49,7 +49,6 @@ The cross-analysis of industry and company size shows that SMEs dominate not jus
 ## Usage
 
 ```bash
-conda activate py311
 python analyze_customers.py
 ```
 
@@ -60,3 +59,6 @@ Generates 4 PNG charts in the current directory.
 - pandas
 - matplotlib
 - seaborn
+
+## References
+Original data is fetched from [Claude Customer Stories](https://claude.com/customers?f80ce999_sort_date=desc) (Claude by Anthropic, 2026)
